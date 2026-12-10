@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-10T11:22:30.928Z",
+  "checkedAt": "2026-12-10T11:25:24.806Z",
   "lastSuccessfulSync": "2026-11-16T05:02:07.352Z",
   "status": "failed",
   "intervalMinutes": 30,
   "builderUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync",
   "workflowUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/workflows/sync.yml",
-  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48534704511",
+  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48535195822",
   "composition": {
     "status": "failed",
     "platforms": [],
@@ -31,7 +31,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 2288,
       "documents": [
         {
@@ -336,7 +336,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 2335,
       "documents": [
         {
@@ -596,7 +596,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 789,
       "documents": [
         {
@@ -776,7 +776,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 1812,
       "documents": [
         {
@@ -1061,7 +1061,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 435,
       "documents": [
         {
@@ -1350,7 +1350,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 859,
       "documents": [],
       "changes": {
@@ -1378,7 +1378,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 308,
       "documents": [
         {
@@ -1479,52 +1479,52 @@
       "kind": "tool",
       "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana",
       "private": true,
-      "revision": "e7635f4e87a51e470053f30036acf326b7cc2f80",
-      "commitDate": "2026-12-07T16:16:48Z",
-      "pushedAt": "2026-12-07T16:16:57Z",
-      "indexedRevision": "e7635f4e87a51e470053f30036acf326b7cc2f80",
+      "revision": "960fb358db30f7b964c93e8dd6e9e40f4e78820b",
+      "commitDate": "2026-12-10T11:25:02Z",
+      "pushedAt": "2026-12-10T11:25:05Z",
+      "indexedRevision": "960fb358db30f7b964c93e8dd6e9e40f4e78820b",
       "importedRevision": null,
       "previousRevision": "1956375066b4dfaec150dda6f3f71a969b044e61",
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
-      "fileCount": 368,
+      "checkedAt": "2026-12-10T11:25:24.806Z",
+      "fileCount": 369,
       "documents": [
         {
           "path": "CLAUDE.md",
-          "sha": "9c8852054d2fef1fcb3374ae56f749b52da997c2",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/CLAUDE.md"
+          "sha": "6126693bf89b3194b65ab4dab59d71fecac721a9",
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/CLAUDE.md"
         },
         {
           "path": "README.md",
           "sha": "cb3ef881d0086abb627099cf61b1904b3c4c6223",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/README.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/README.md"
         },
         {
           "path": "docs/ASSETS.md",
           "sha": "1e2d1ca0d64e4759331de6660bed9a3e13453049",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/docs/ASSETS.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/docs/ASSETS.md"
         },
         {
           "path": "docs/COVERAGE.md",
           "sha": "fa363e8fe04f90c6169e4076118260e42da391dc",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/docs/COVERAGE.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/docs/COVERAGE.md"
         },
         {
           "path": "docs/FUNCTIONS.md",
           "sha": "e2fd424439436a230824a822ff97e66c7743a476",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/docs/FUNCTIONS.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/docs/FUNCTIONS.md"
         },
         {
           "path": "docs/SENTINEL-DESIGN-STANDARD.md",
           "sha": "32535ebcdc2133b3e3bca709c0ab73aeea23f2fb",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/e7635f4e87a51e470053f30036acf326b7cc2f80/docs/SENTINEL-DESIGN-STANDARD.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-plan-manager-solana/blob/960fb358db30f7b964c93e8dd6e9e40f4e78820b/docs/SENTINEL-DESIGN-STANDARD.md"
         }
       ],
       "changes": {
         "initial": false,
-        "added": 295,
+        "added": 296,
         "changed": 21,
         "removed": 0,
         "paths": [
@@ -1543,6 +1543,7 @@
           "public/design-guideline.html",
           "public/fonts/outfit-latin-wght-normal.woff2",
           "scripts/run.mjs",
+          "web/AGENTS.md",
           "web/app/[[...screen]]/page.tsx",
           "web/app/globals.css",
           "web/app/layout.tsx",
@@ -1566,8 +1567,7 @@
           "web/public/flags/af.svg",
           "web/public/flags/ag.svg",
           "web/public/flags/ai.svg",
-          "web/public/flags/al.svg",
-          "web/public/flags/am.svg"
+          "web/public/flags/al.svg"
         ]
       }
     },
@@ -1588,7 +1588,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-10T11:22:30.928Z",
+      "checkedAt": "2026-12-10T11:25:24.806Z",
       "fileCount": 425,
       "documents": [
         {
