@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-12T13:09:51.228Z",
+  "checkedAt": "2026-12-12T13:16:48.228Z",
   "lastSuccessfulSync": "2026-11-16T05:02:07.352Z",
   "status": "failed",
   "intervalMinutes": 30,
   "builderUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync",
   "workflowUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/workflows/sync.yml",
-  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48978087429",
+  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48978749383",
   "composition": {
     "status": "failed",
     "platforms": [],
@@ -31,7 +31,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 2288,
       "documents": [
         {
@@ -336,7 +336,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 2335,
       "documents": [
         {
@@ -596,7 +596,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 789,
       "documents": [
         {
@@ -776,7 +776,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 1812,
       "documents": [
         {
@@ -1061,7 +1061,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 435,
       "documents": [
         {
@@ -1350,7 +1350,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 859,
       "documents": [],
       "changes": {
@@ -1378,7 +1378,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 308,
       "documents": [
         {
@@ -1488,7 +1488,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 368,
       "documents": [
         {
@@ -1574,57 +1574,57 @@
       "kind": "tool",
       "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana",
       "private": true,
-      "revision": "3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9",
-      "commitDate": "2026-12-12T13:09:29Z",
-      "pushedAt": "2026-12-12T13:09:34Z",
-      "indexedRevision": "3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9",
+      "revision": "db6b4bbaa414b82e25327743fa75225d936db411",
+      "commitDate": "2026-12-12T13:16:28Z",
+      "pushedAt": "2026-12-12T13:16:32Z",
+      "indexedRevision": "db6b4bbaa414b82e25327743fa75225d936db411",
       "importedRevision": null,
       "previousRevision": "66c233f00f71725fd98ee1463924629489c2e09b",
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-12T13:09:51.228Z",
+      "checkedAt": "2026-12-12T13:16:48.228Z",
       "fileCount": 459,
       "documents": [
         {
           "path": "CLAUDE.md",
           "sha": "8a539676d098834c739ce52191081d5d77ac1fe6",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/CLAUDE.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/CLAUDE.md"
         },
         {
           "path": "README.md",
           "sha": "3f8893e48fb7ec067d4d043227c2d5074b9aba33",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/README.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/README.md"
         },
         {
           "path": "docs/ASSETS.md",
           "sha": "df800b0542b0907afcce6610e845371cac836e3a",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/ASSETS.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/ASSETS.md"
         },
         {
           "path": "docs/CB33-PORT-MAP.md",
           "sha": "616e242a67e170e2d01bf1521f9edceb0305300d",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/CB33-PORT-MAP.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/CB33-PORT-MAP.md"
         },
         {
           "path": "docs/COVERAGE.md",
           "sha": "7a2d503f18515bb35f4bbca137993a7ff36280ef",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/COVERAGE.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/COVERAGE.md"
         },
         {
           "path": "docs/SOLANA-MAPPING.md",
           "sha": "d4ff5c1988e3754e28a30e9df9596dc38585ad9c",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/SOLANA-MAPPING.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/SOLANA-MAPPING.md"
         },
         {
           "path": "docs/UPSTREAM-HNSD.md",
           "sha": "595362542898679227c5ae7279cbd3b1b6a5cc58",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/UPSTREAM-HNSD.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/UPSTREAM-HNSD.md"
         },
         {
           "path": "docs/WEB-CONSOLE-FEASIBILITY.md",
           "sha": "18d58bc1412a6b3c68adaca33d6b9a970f8f89af",
-          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/3276c5b0826f39a5f7d5e883f5c64d3a1d7278f9/docs/WEB-CONSOLE-FEASIBILITY.md"
+          "url": "https://github.com/Sentinel-Bluebuilder/sentinel-node-manager-solana/blob/db6b4bbaa414b82e25327743fa75225d936db411/docs/WEB-CONSOLE-FEASIBILITY.md"
         }
       ],
       "changes": {
