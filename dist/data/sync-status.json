@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-11T21:30:01.225Z",
+  "checkedAt": "2026-12-12T11:32:05.223Z",
   "lastSuccessfulSync": "2026-11-16T05:02:07.352Z",
   "status": "failed",
   "intervalMinutes": 30,
   "builderUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync",
   "workflowUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/workflows/sync.yml",
-  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48879740224",
+  "runUrl": "https://github.com/Sentinel-Bluebuilder/sentinel-builder-sync/actions/runs/48969097220",
   "composition": {
     "status": "failed",
     "platforms": [],
@@ -31,7 +31,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 2288,
       "documents": [
         {
@@ -336,7 +336,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 2335,
       "documents": [
         {
@@ -596,7 +596,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 789,
       "documents": [
         {
@@ -776,7 +776,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 1812,
       "documents": [
         {
@@ -1061,7 +1061,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 435,
       "documents": [
         {
@@ -1350,7 +1350,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 859,
       "documents": [],
       "changes": {
@@ -1378,7 +1378,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 308,
       "documents": [
         {
@@ -1488,7 +1488,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 368,
       "documents": [
         {
@@ -1583,7 +1583,7 @@
       "reviewedRevision": null,
       "reviewStatus": "review-required",
       "syncStatus": "indexed",
-      "checkedAt": "2026-12-11T21:30:01.225Z",
+      "checkedAt": "2026-12-12T11:32:05.223Z",
       "fileCount": 425,
       "documents": [
         {
