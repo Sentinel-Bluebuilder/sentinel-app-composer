@@ -5,7 +5,7 @@ licensed under its own terms, not under this repository's license.
 
 ## Fonts
 
-Funnel Display, JetBrains Mono and Lato: SIL Open Font License 1.1.
+Outfit ([license](dist/fonts/outfit-OFL.txt)), Funnel Display, JetBrains Mono and Lato: SIL Open Font License 1.1.
 
 Noto Sans Mono: SIL Open Font License, text in [`dist/fonts/noto-sans-mono-LICENSE.txt`](dist/fonts/noto-sans-mono-LICENSE.txt).
 
