@@ -20,7 +20,7 @@
     "changes": "Local Windows 11 vector, filled with Windows blue #0078D4."
   },
   "apple.svg": {
-    "source": "runner-console/public/brands/apple.svg",
+    "source": "Local file: apple.svg",
     "changes": "Local white Apple mark, copied unchanged."
   },
   "android.svg": {
