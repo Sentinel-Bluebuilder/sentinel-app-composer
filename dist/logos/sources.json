@@ -16,7 +16,7 @@
   "../protocols/xray-on-light.svg": { "source": "https://github.com/XTLS/Xray-docs-next/blob/main/docs/public/logo-light.svg", "attribution": "Project X, CC-BY-SA-4.0. Copied unchanged from the local protocol bundle." },
   "../protocols/hysteria2-on-light.svg": { "source": "https://github.com/apernet/hysteria-website/blob/master/docs/assets/logo.svg", "attribution": "apernet, MIT. Existing light-scheme variant from the local protocol bundle." },
   "windows.svg": {
-    "source": "runner/deck-working/recovery-audit/sdk-ecosystem-logos/windows11.svg",
+    "source": "Local file: windows11.svg",
     "changes": "Local Windows 11 vector, filled with Windows blue #0078D4."
   },
   "apple.svg": {
@@ -24,7 +24,7 @@
     "changes": "Local white Apple mark, copied unchanged."
   },
   "android.svg": {
-    "source": "runner/deck-working/recovery-audit/sdk-ecosystem-logos/android.svg",
+    "source": "Local file: android.svg",
     "changes": "Local Android vector, filled with Android green #3DDC84."
   },
   "linux.png": { "source": "https://www.kernel.org/theme/images/logos/tux.png" },
